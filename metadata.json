@@ -1,0 +1,6 @@
+{
+  "name": "PulseDesk",
+  "description": "Live stock ticker and zoomable daily chart with technical buy and sell signals for SPY, QQQ, NVDA, and ANT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
